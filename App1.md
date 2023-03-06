@@ -13,9 +13,7 @@ C:\Users\44780\OneDrive\Pictures\Screenshots\2023-03-06 (3).png
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
-C:\Users\44780\OneDrive\Pictures\Screenshots\2023-03-06 (1).png
-C:\Users\44780\OneDrive\Pictures\Screenshots\2023-03-06 (2).png
+![Screen Shot 1](https://github.com/Sakthy1/Cosoleapp/blob/master/ConsoleAppProject/App01/Srennshot1.png)
 
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
 ### Screen Shot 2 
