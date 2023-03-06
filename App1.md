@@ -15,11 +15,11 @@ C:\Users\44780\OneDrive\Pictures\Screenshots\2023-03-06 (3).png
 One Sample Conversion with valid data
 ![Screen Shot 1](https://github.com/Sakthy1/Cosoleapp/blob/master/ConsoleAppProject/App01/Srennshot1.png)
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
