@@ -28,13 +28,20 @@ The first version of this application will allow a tutor to enter a single mark 
 ![screen shot](https://1drv.ms/i/s!AsLKqdg7ZmQSmCecf94Pv-DRdex7?e=QoYYRM.png)
 
 ### UML: Class Diagram 
-*to be inserted by the student*
+![Screenshot (1)](https://user-images.githubusercontent.com/114680260/225905365-52d8eaad-3477-4f1d-9aba-6bfdd3676474.png)
+
 ## Testing
 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![image](https://user-images.githubusercontent.com/114680260/225906347-3d779fa1-8fbd-4eda-a863-280c61c92b13.png)
+
+![aapp3](https://user-images.githubusercontent.com/114680260/225906740-8766a8b8-c1ab-4180-8aa8-ce1554f09ff4.png)
+![aapp3 1](https://user-images.githubusercontent.com/114680260/225907130-2997afda-a6f7-47b6-bbf9-25272b75bdb4.png)
+![app3 2](https://user-images.githubusercontent.com/114680260/225907370-5d9ae6d4-5cc5-4dd4-8840-c9554e7d2474.png)
+
+
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
