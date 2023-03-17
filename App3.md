@@ -29,7 +29,8 @@ The first version of this application will allow a tutor to enter a single mark 
 
 
 ### UML: Class Diagram 
-![Screenshot (1)](https://user-images.githubusercontent.com/114680260/225905365-52d8eaad-3477-4f1d-9aba-6bfdd3676474.png)
+![image](https://user-images.githubusercontent.com/114680260/225924214-ec2b5550-8b47-4f61-bfba-8e2d7b0d6e8a.png)
+
 
 ## Testing
 
