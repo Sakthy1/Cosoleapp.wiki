@@ -36,23 +36,20 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
+![image](https://user-images.githubusercontent.com/114680260/225909302-52531371-f397-41a6-a4d3-4f9eb452f475.png)
+![image](https://user-images.githubusercontent.com/114680260/225909857-5294ce85-d2f7-43e1-bdf1-847014efff94.png)
+![app3 2](https://user-images.githubusercontent.com/114680260/225907370-5d9ae6d4-5cc5-4dd4-8840-c9554e7d2474.png)
+
+### Results of Unit Testing
 ![image](https://user-images.githubusercontent.com/114680260/225906347-3d779fa1-8fbd-4eda-a863-280c61c92b13.png)
 
 ![aapp3](https://user-images.githubusercontent.com/114680260/225906740-8766a8b8-c1ab-4180-8aa8-ce1554f09ff4.png)
 ![aapp3 1](https://user-images.githubusercontent.com/114680260/225907130-2997afda-a6f7-47b6-bbf9-25272b75bdb4.png)
 
 
-
-
-
-### Results of Unit Testing
-![image](https://user-images.githubusercontent.com/114680260/225909302-52531371-f397-41a6-a4d3-4f9eb452f475.png)
-![image](https://user-images.githubusercontent.com/114680260/225909857-5294ce85-d2f7-43e1-bdf1-847014efff94.png)
-![app3 2](https://user-images.githubusercontent.com/114680260/225907370-5d9ae6d4-5cc5-4dd4-8840-c9554e7d2474.png)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Calculate and display the mean mark, the minimum mark and the maximum mark
+2. Calculate and display a grade profile (the percentage of students obtaining each grade)     
+3. A Mobile phone version of the App which can save, open and edit the student and their marks
+4. Add code to display the student grades as a pie chart.
