@@ -35,11 +35,18 @@ The user can:-
 ![image](https://user-images.githubusercontent.com/114680260/229132341-f8aca27f-7bb6-4c69-a9f1-100d4f5c45ad.png)
 
 ### UML: Class Diagram
-*to be replaced by the student*      
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+     
+![image](https://user-images.githubusercontent.com/114680260/229136821-dfac6495-24ca-4c69-9046-404b00e5eb10.png)
 
 ## Testing
-*Just add a screen shot of the 9 features listed*
+![image](https://user-images.githubusercontent.com/114680260/229137412-90eac536-dec5-4e7c-bdd4-c91fdfeaee57.png)
+![image](https://user-images.githubusercontent.com/114680260/229138008-3b693928-4f74-4e0b-babb-5c4939cf2b09.png)
+![image](https://user-images.githubusercontent.com/114680260/229138166-b5ef49df-72c5-435b-a054-d3776bbdbb01.png)
+![image](https://user-images.githubusercontent.com/114680260/229138339-4a070f13-0896-44b5-8589-539ad5c52cc5.png)
+![image](https://user-images.githubusercontent.com/114680260/229138614-68095404-fb9f-4e9f-8a06-cbc8bde99560.png)
+![image](https://user-images.githubusercontent.com/114680260/229138863-be73470b-d8c1-4d1d-b67e-eaaa50194801.png)
+![image](https://user-images.githubusercontent.com/114680260/229139024-2a138301-b310-4ddc-8962-461a9035d8f9.png)
+
 
 ### Black Box Testing
 *NONE*
