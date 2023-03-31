@@ -53,9 +53,10 @@ The user can:-
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
+1.Create post pages.
 2. Creat messagepost ,photo post, news feed post and like.
-3.add advance features
-4. we will create the web version
-5.we should develop mobile app
+3.add advance features.
+
+4. we will create the web version.
+5.we should develop mobile app.
 
